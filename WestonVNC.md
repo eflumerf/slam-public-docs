@@ -10,7 +10,7 @@ Weston can be unhappy with multiple simultaneous VNC users of the same desktop.
 
 ### Configuration
 
-Each user should customize `~/.config/weston.ini` to fit their needs.
+Weston is a very minimal desktop. Each user should customize `~/.config/weston.ini` to fit their needs.
 This is a good starting point:
 
 ```ini
@@ -20,6 +20,14 @@ locking=false
 [vnc]
 mode=1280x720
 resizeable=true
+
+[launcher]
+icon=/usr/share/icons/gnome/24x24/apps/utilities-terminal.png
+path=/usr/bin/weston-terminal
+
+[launcher]
+icon=/usr/share/icons/hicolor/24x24/apps/firefox.png
+path=/usr/bin/firefox
 ```
 
 **NOTE**: Locking must be enabled if there are non-VNC users of Weston.
